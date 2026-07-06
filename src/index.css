@@ -1,0 +1,54 @@
+@import "tailwindcss";
+
+@theme {
+  /* Primary — deep indigo (trust, tech-forward travel brand) */
+  --color-brand-primary: #4338CA;
+  --color-brand-primary-light: #6366F1;
+  --color-brand-primary-dark: #312E81;
+
+  /* Accent — warm coral (CTAs, ratings, highlights) */
+  --color-brand-accent: #FB7185;
+  --color-brand-accent-dark: #E11D48;
+  --color-brand-accent-light: #FFE4E6;
+
+  /* Support */
+  --color-brand-teal: #0D9488;
+  --color-brand-amber: #F59E0B;
+
+  /* Neutrals */
+  --color-surface: #F6F7FB;
+  --color-surface-alt: #EEF0F8;
+  --color-ink: #14162B;
+  --color-ink-light: #565A78;
+  --color-line: #E4E6F1;
+
+  --font-display: "Sora", sans-serif;
+  --font-sans: "Inter", sans-serif;
+}
+
+@utility font-display {
+  font-family: var(--font-display);
+}
+
+@utility font-sans {
+  font-family: var(--font-sans);
+}
+
+* {
+  scrollbar-width: thin;
+  scrollbar-color: var(--color-brand-primary-light) transparent;
+}
+
+@utility line-clamp-1 {
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 1;
+}
+
+@utility line-clamp-2 {
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
